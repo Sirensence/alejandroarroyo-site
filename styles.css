@@ -89,6 +89,7 @@ button, input { font: inherit; }
 .bio-copy p:last-child { margin-bottom: 0; }
 .bio-copy cite { color: var(--ink); font-family: var(--serif); }
 .music-link { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
+.music-link:has(cite) { display: inline-block; }
 .music-link:hover, .music-link:focus-visible { text-decoration-thickness: 2px; }
 .areas {
   display: grid;
